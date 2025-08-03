@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Usuarios y Tareas</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+  <h1>Tareas</h1>
+
+  <form id="formTarea">
+    <input name="descripcion" placeholder="Descripción" required>
+    <button type="submit">Agregar tarea</button>
+  </form>
+
+  <h2>Mis tareas</h2>
+  <table id="tablaTareas">
+    <thead>
+      <tr>
+        <th>Descripción</th>
+        <th>Hecho</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="listaTareas"></tbody>
+  </table>
+
+  <button id="salir">Salir</button>
+  <button id="borrarCuenta">Eliminar mi cuenta</button>
+
+
+  <script type="module" src="../javascript/funciones/PeticionPagina.js"></script>
+</body>
+</html>

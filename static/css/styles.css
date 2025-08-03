@@ -1,0 +1,148 @@
+body {
+  font-family: Montserrat;
+  margin: 25px;
+  background-color: #f0f2f5;
+}
+
+h1, h2 {
+  color: #333;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 10px auto;
+  margin-bottom: 50px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form input {
+  font-family: Montserrat;
+  width: calc(100% - 20px);
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  font-family: Montserrat;
+  width: 100%;
+  padding: 10px;
+  background: #007BFF;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+#mensaje {
+  font-family: Montserrat;
+  text-align: center;
+  color: #d9534f;
+  margin-top: 8px;
+}
+
+table {
+  font-family: Montserrat;
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+table th, table td {
+  font-family: Montserrat;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table th {
+  font-family: Montserrat;
+  background-color: #007BFF;
+  color: white;
+}
+
+button.borrar, button.guardar {
+  font-family: Montserrat;
+  margin: 0 4px;
+  padding: 5px 10px;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 4px;
+}
+
+button.borrar {
+  background: #dc3545;
+  color: white;
+}
+
+button.guardar {
+  background: #28a745;
+  color: white;
+}
+
+button.borrar:hover {
+  background: #c82333;
+}
+
+button.guardar:hover {
+  background: #218838;
+}
+
+#salir {
+  font-family: Montserrat;
+  display: block;
+  margin: 20px auto;
+  padding: 8px 20px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#salir:hover {
+  background: #5a6268;
+}
+
+input.desc {
+  font-family: Montserrat;
+  width: 90%;
+  padding: 6px;
+  margin-bottom: 4px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+}
+
+input.hecho {
+  transform: scale(1.2);
+  margin-top: 5px;
+}
+
+#borrarCuenta {
+  font-family: Montserrat;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+  transition: background-color 0.3s ease;
+}
+
+#borrarCuenta:hover {
+  background-color: #cc0000;
+}
